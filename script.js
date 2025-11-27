@@ -1,4 +1,4 @@
- const cells = document.querySelectorAll(".cell");
+const cells = document.querySelectorAll(".cell");
 const statusText = document.getElementById("status");
 const resetBtn = document.getElementById("reset");
 
@@ -94,3 +94,4 @@ function checkWin() {
 }
 
 resetBtn.onclick = startGame;
+
